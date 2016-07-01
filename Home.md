@@ -1,17 +1,18 @@
-# ofxThreadedSlideshow
+# # ofxThreadedSlideshow
 
-# This is an addon for openFrameworks - tested on version 0.9.3 Linux x64
-# Written by Aaron Bocanegra of Nontrivial Studio
-# Creative Commons Attribution-ShareAlike 4.0 International License
-# June 2016
-#
-# This is the first version. Updates will include:
-#    The ability to load images via URL rather than just locally.
-#    Video player implementation, so images and videos can be played.
+_This is an addon for openFrameworks - tested on version 0.9.3 Linux x64_
+ _Written by Aaron Bocanegra of Nontrivial Studio_
+ _Creative Commons Attribution-ShareAlike 4.0 International License_
+ _June 2016_
 
-# Formats searched for in directory: png, jpg, bmp, gif (non-animated), tif, psd    
+ _This is the first version. Updates will include:_
+    _The ability to load images via URL rather than just locally._
+    _Video player implementation, so images and videos can be played._
+
+_** Formats searched for in directory: png, jpg, bmp, gif (non-animated), tif, psd    **_
+
+###  Initialization Options
  
-# Initialization Options 
     `ofxThreadedSlideshow()`
     `{`
         `mode = 0; // 0 = Local, 1 = URL Currently only mode 0 (local)`
@@ -30,13 +31,13 @@
         `stretch = false;     //Stretch image to fill screen`
     `}`
     
-#Basic Usage
-##########################ofApp.h
+### Basic Usage
+
+**ofApp.h**
 `#include "ofxThreadedSlideshow.h"`
     `ofImage slide;`
     `ofxThreadedSlideshow slideshow;`
-##########################ofApp.cpp
-`//--------------------------------------------------------------`
+**ofApp.cpp**
 `void ofApp::setup(){`
     `...`
     `//Setup Slideshow and start thread`
@@ -54,7 +55,6 @@
     `slide.allocate(slideshow.width,slideshow.height,OF_IMAGE_COLOR_ALPHA);`
 `}`
 
-`//--------------------------------------------------------------`
 `void ofApp::update(){`
     `...`
     `if(slideshow.isThreadRunning() && slideshow.isNewFrame){`
@@ -63,7 +63,6 @@
     `}`
 `}`
 
-`//--------------------------------------------------------------`
 `void ofApp::draw(){`
     `ofSetColor(255,slideshow.fadeAlpha);`
     `slide.draw(slideshow.getPos(), slideshow.scaledWidth, slideshow.scaledHeight);`

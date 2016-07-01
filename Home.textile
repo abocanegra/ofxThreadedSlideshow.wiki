@@ -1,0 +1,20 @@
+ofxThreadedSlideshow 
+This is an addon for openFrameworks
+Tested on openFrameworks version 0.9.3
+Linux x64
+
+Abilities:
+Load images from folder within data.
+Fade in/out
+Image Duration
+Scale images (auto scale down images larger than viewer)
+center images
+stretch images
+manual control (defaults to auto play)
+toggle info (Number of Images | Timer | Current Image)
+
+Searches folder for: jpg, png, bmp, gif (non-animated), tiff, psd
+
+Creative Commons Attribution-ShareAlike 4.0 International License
+Aaron Bocanegra from Nontrivial Studio
+June 2016

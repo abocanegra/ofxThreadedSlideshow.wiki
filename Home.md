@@ -1,4 +1,4 @@
-# # ofxThreadedSlideshow
+#ofxThreadedSlideshow
 
 _This is an addon for openFrameworks - tested on version 0.9.3 Linux x64_
  _Written by Aaron Bocanegra of Nontrivial Studio_
@@ -39,7 +39,6 @@ _** Formats searched for in directory: png, jpg, bmp, gif (non-animated), tif, p
     `ofxThreadedSlideshow slideshow;`
 **ofApp.cpp**
 `void ofApp::setup(){`
-    `...`
     `//Setup Slideshow and start thread`
     `slideshow.folder = "images/slideshow";`
     `slideshow.width = ofGetWindowWidth();`
@@ -56,7 +55,6 @@ _** Formats searched for in directory: png, jpg, bmp, gif (non-animated), tif, p
 `}`
 
 `void ofApp::update(){`
-    `...`
     `if(slideshow.isThreadRunning() && slideshow.isNewFrame){`
        `slide.load(slideshow.currentImage());`
        `slideshow.setPosSize(slide.getWidth(), slide.getHeight());`
